@@ -9,5 +9,7 @@ build/
 .cxx
 *.apk
 *.aab
+*.jks
+*.keystore
 server/node_modules/
 server/*.sqlite*
